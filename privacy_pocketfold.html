@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pocketfold — Privacy Policy</title>
-<meta name="description" content="Privacy policy of the Pocketfold travel planner app: what stays on your device and the three cases in which data leaves it.">
+<meta name="description" content="Privacy policy of the Pocketfold travel planner app: what stays on your device and the cases in which data leaves it.">
 <meta name="color-scheme" content="light dark">
 <style>
   :root {
@@ -61,20 +61,20 @@
   <div class="brand">Pocketfold</div>
   <h1>Privacy Policy</h1>
   <dl class="meta">
-    <dt>Effective date</dt><dd>9 September 2026</dd>
+    <dt>Effective date</dt><dd>18 December 2026</dd>
     <dt>Developer</dt><dd>Stanislav Kozlovskii (“we”, “us”)</dd>
     <dt>Contact</dt><dd><a href="mailto:stan.kozlovskii@gmail.com">stan.kozlovskii@gmail.com</a></dd>
   </dl>
 </header>
 
-<p>Pocketfold is an offline-first travel planner for iOS and Android. This policy describes what data the app handles, what stays on your device, and the three situations in which data leaves it.</p>
+<p>Pocketfold is an offline-first travel planner for iOS and Android. This policy describes what data the app handles, what stays on your device, and the situations in which data leaves it.</p>
 
 <h2 id="summary">1. The short version</h2>
 <div class="summary">
 <ul>
   <li>Everything you enter — trips, flights, hotels, activities, visa notes, checklists, expenses, attachments, reminders — is stored <strong>only on your device</strong>. There is no account and no cloud copy. We cannot see it.</li>
-  <li>Data leaves your device in exactly three cases: <strong>(a)</strong> you choose to scan a document, <strong>(b)</strong> the app refreshes currency exchange rates, <strong>(c)</strong> you buy or restore a subscription through Google Play or the App Store.</li>
-  <li>We do not show ads, do not use advertising identifiers, and do not collect analytics or crash reports.</li>
+  <li>Data leaves your device in exactly four cases: <strong>(a)</strong> you choose to scan a document, <strong>(b)</strong> the app refreshes currency exchange rates, <strong>(c)</strong> you buy or restore a subscription through Google Play or the App Store, <strong>(d)</strong> the app sends anonymous usage statistics (which screens are opened, trips and events created, scans started and finished, purchases made) under a random identifier that is not linked to you. Your trip content is never part of it.</li>
+  <li>We do not show ads, do not use advertising identifiers, do not track you across apps, and do not collect crash reports.</li>
 </ul>
 </div>
 
@@ -90,7 +90,7 @@
   <li>The file is received by a server we operate on <strong>Google Cloud Run in the <code>europe-west1</code> (Belgium) region</strong>. It is held in memory only for the duration of the request; we do not write it to disk or to any database.</li>
   <li>The file is forwarded to the <strong>Google Gemini API</strong> (Google LLC / Google Ireland Ltd) for text recognition. Google acts as our processor. Under the Gemini API terms for paid services, Google does not use this content to train its models, but may retain prompts for a limited period for abuse detection. See <a href="https://ai.google.dev/gemini-api/terms" rel="noopener">Google’s Gemini API terms</a>.</li>
   <li>The recognised fields are returned to your device and stored there, like anything else you type. <strong>We do not keep the file or the recognised text.</strong> Always check recognised data against the original document.</li>
-  <li>Together with the file, the request carries an anonymous app identifier (see <a href="#purchases">section 5</a>) and an app token that identifies the Pocketfold app, not you.</li>
+  <li>Together with the file, the request carries an anonymous app identifier (see <a href="#purchases">section 6</a>) and an app token that identifies the Pocketfold app, not you.</li>
 </ul>
 <p>What we retain about the request:</p>
 <ul>
@@ -102,29 +102,39 @@
 <h2 id="rates">4. Currency exchange rates</h2>
 <p>When you open an expense screen the app may request the day’s exchange rates from a rate server we operate. The request contains no user data — it asks for the current rate table and nothing else. As with any web request, that server sees your IP address in its standard logs.</p>
 
-<h2 id="purchases">5. Subscriptions and purchases (RevenueCat)</h2>
+<h2 id="analytics">5. Usage statistics (analytics)</h2>
+<p>To understand how the app is used and what to improve, the app sends anonymous usage events to <strong>PostHog</strong> (PostHog, Inc., servers in the United States). Examples: a screen was opened, a trip was created, a flight or hotel was saved, a scan was started and how it ended, the subscription screen was shown, a purchase was completed or cancelled, a trip was shared.</p>
+<p>Each event carries:</p>
+<ul>
+  <li>a random identifier generated on your device for this purpose only (not your name, email, phone number, advertising ID or device serial number; it is not shared with any other app or service);</li>
+  <li>technical context: app version, operating system and version, device model, screen size, interface language, whether you have a PRO subscription, the home country you chose in Settings (if any), and the approximate location (country and city) derived from your IP address at the time of sending (the IP address itself is not stored with the event).</li>
+</ul>
+<p>We do not send your trip content: no trip names, places, dates, flight numbers, bookings, notes, expenses, documents or anything else you type. Event properties are limited to counts, yes/no flags and categories such as “flight” or “hotel”.</p>
+<p>The data is used only in aggregate to improve the app. It is never used for advertising, never sold and not combined with data from other companies. PostHog processes it on our behalf under its <a href="https://posthog.com/privacy" rel="noopener">privacy policy</a>. Because the identifier is anonymous, we cannot find or delete the events of a particular person; reinstalling the app creates a new identifier.</p>
+
+<h2 id="purchases">6. Subscriptions and purchases (RevenueCat)</h2>
 <p>Pocketfold PRO is sold through Google Play and the App Store. Payment is handled entirely by Google or Apple; <strong>we never see your card or bank details.</strong></p>
 <p>To know whether your subscription is active, the app uses <strong>RevenueCat</strong> (RevenueCat, Inc.), a subscription-management service. RevenueCat generates a random, anonymous app identifier on your device (it is not tied to your name, email or Google/Apple account) and receives from the store the purchase receipt: product bought, purchase and expiry dates, transaction identifiers. RevenueCat’s own policy: <a href="https://www.revenuecat.com/privacy" rel="noopener">revenuecat.com/privacy</a>.</p>
 <p>The same anonymous identifier is sent with each scan request (<a href="#scanning">section 3</a>) so our server can look up your plan and count your scans. Our server queries RevenueCat with that identifier; the answer is cached for one minute.</p>
 
-<h2 id="notifications">6. Notifications</h2>
+<h2 id="notifications">7. Notifications</h2>
 <p>Reminders are scheduled locally on the device with the operating system’s notification service. No notification data leaves the device and we run no push server.</p>
 
-<h2 id="permissions">7. Permissions the app asks for</h2>
+<h2 id="permissions">8. Permissions the app asks for</h2>
 <div class="table-wrap">
 <table>
   <thead><tr><th>Permission</th><th>Why</th></tr></thead>
   <tbody>
     <tr><td>Notifications</td><td>Reminders for check-in, departure, visa deadlines and checklist items</td></tr>
     <tr><td>Run after reboot (Android)</td><td>Re-arm scheduled reminders after the device restarts</td></tr>
-    <tr><td>Internet</td><td>Scanning, exchange rates, purchases — nothing else</td></tr>
+    <tr><td>Internet</td><td>Scanning, exchange rates, purchases and anonymous usage statistics — nothing else</td></tr>
     <tr><td>Photos / files (via the system picker)</td><td>Attach a ticket or photo, or pick a document to scan. The app uses the system photo and file pickers and receives only the items you select; it has no access to your library</td></tr>
     <tr><td>Camera (via the system camera)</td><td>Photograph a document to scan or attach. The app receives only the photo you take</td></tr>
   </tbody>
 </table>
 </div>
 
-<h2 id="third-parties">8. Third parties</h2>
+<h2 id="third-parties">9. Third parties</h2>
 <div class="table-wrap">
 <table>
   <thead><tr><th>Party</th><th>What they receive</th><th>Role</th></tr></thead>
@@ -132,16 +142,17 @@
     <tr><td>Google Cloud (Cloud Run, Cloud Logging, Firestore)</td><td>Scanned files in transit, request logs, usage counters</td><td>Hosting provider / processor</td></tr>
     <tr><td>Google Gemini API</td><td>Scanned files</td><td>Text-recognition processor</td></tr>
     <tr><td>RevenueCat, Inc.</td><td>Anonymous app identifier, store receipts</td><td>Subscription-management processor</td></tr>
+    <tr><td>PostHog, Inc.</td><td>Anonymous usage events (<a href="#analytics">section 5</a>)</td><td>Analytics processor</td></tr>
     <tr><td>Google Play / Apple App Store</td><td>Your purchase</td><td>Merchant of record</td></tr>
   </tbody>
 </table>
 </div>
 <p>We do not sell personal data and do not share it with anyone for advertising or marketing.</p>
 
-<h2 id="security">9. Security</h2>
+<h2 id="security">10. Security</h2>
 <p>All network connections use TLS. Server-side counters and logs are stored in Google Cloud under access controls limited to the developer. The database on your device is protected by your device’s own security (passcode, encryption) — we recommend keeping it enabled, since the app can hold copies of travel documents.</p>
 
-<h2 id="retention">10. Data retention summary</h2>
+<h2 id="retention">11. Data retention summary</h2>
 <div class="table-wrap">
 <table>
   <thead><tr><th>Data</th><th>Where</th><th>How long</th></tr></thead>
@@ -151,21 +162,22 @@
     <tr><td>Server request logs</td><td>Google Cloud Logging</td><td>30 days</td></tr>
     <tr><td>Free-tier daily counters (per IP)</td><td>Firestore</td><td>Current day; older documents are purged</td></tr>
     <tr><td>Scan counters (per anonymous id / purchase reference)</td><td>Firestore</td><td>Current billing period, plus purchase references needed to prevent double-crediting</td></tr>
+    <tr><td>Anonymous usage events</td><td>PostHog (United States)</td><td>1 year, then deleted</td></tr>
     <tr><td>Purchase records</td><td>RevenueCat, Google/Apple</td><td>Per their policies</td></tr>
   </tbody>
 </table>
 </div>
 
-<h2 id="rights">11. Your rights</h2>
+<h2 id="rights">12. Your rights</h2>
 <p>You can view, export and delete all on-device data yourself from the app. To ask us to delete the server-side counters associated with your anonymous identifier, or for any other request about your data, email <a href="mailto:stan.kozlovskii@gmail.com">stan.kozlovskii@gmail.com</a> and include the anonymous identifier shown in Settings → About.</p>
 
-<h2 id="children">12. Children</h2>
+<h2 id="children">13. Children</h2>
 <p>Pocketfold is not directed at children under 16 and we do not knowingly collect data from them.</p>
 
-<h2 id="changes">13. Changes</h2>
+<h2 id="changes">14. Changes</h2>
 <p>We will post any changes on this page and update the effective date. Material changes to what leaves your device will also be announced in the app.</p>
 
-<h2 id="contact">14. Contact</h2>
+<h2 id="contact">15. Contact</h2>
 <p>Stanislav Kozlovskii<br><a href="mailto:stan.kozlovskii@gmail.com">stan.kozlovskii@gmail.com</a></p>
 
 <footer>

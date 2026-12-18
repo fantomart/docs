@@ -166,22 +166,26 @@
       <!-- ============ ENGLISH ============ -->
       <div class="card" id="en">
         <h2>Privacy Policy</h2>
-        <p class="eff">Last updated: 3 July 2026</p>
+        <p class="eff">Last updated: 18 December 2026</p>
 
         <p>
           This Privacy Policy explains how the <strong>Curro</strong> mobile app
           (“the App”, “we”, “us”) handles information when you use it. Curro is
           a currency converter with a built-in calculator. We designed it to
-          work without collecting personal data.
+          work without collecting personal data. We collect only anonymous usage
+          statistics (which screens are opened, which currencies are converted,
+          currency searches that found nothing, purchases made) under a random
+          identifier that is not linked to you.
         </p>
 
         <h3>1. Information we do not collect</h3>
         <p>
           Curro does <strong>not</strong> require an account and does
           <strong>not</strong> collect, store, or transmit any personal data
-          such as your name, email address, contacts, location, or advertising
-          identifiers. The App contains no analytics, tracking, or advertising
-          SDKs.
+          such as your name, email address, contacts, precise location, or
+          advertising identifiers. The App contains no tracking or advertising
+          SDKs. The anonymous usage statistics described in section 4 are the
+          only data the App sends about how it is used.
         </p>
 
         <h3>2. Data stored on your device</h3>
@@ -212,7 +216,53 @@
           to identify or track you.
         </p>
 
-        <h3>4. Purchases</h3>
+        <h3>4. Usage statistics (analytics)</h3>
+        <p>
+          The App sends anonymous usage events to <strong>PostHog</strong>
+          (PostHog, Inc., servers in the United States) — for example “amount
+          entered” with the two currency codes, “currency changed”, “Premium
+          screen shown” or “rates loaded” with whether they came from the
+          server or the offline copy. We use them only in aggregate, to see
+          which currencies matter, whether rates reach users and how the App
+          can be improved.
+        </p>
+        <ul>
+          <li>
+            Each event carries a <strong>random identifier</strong> generated on
+            your device for this purpose only. It is not your name, email, phone
+            number, Advertising ID or device serial number, and it is not shared
+            with other apps.
+          </li>
+          <li>
+            Technical context sent with events: app version, operating system
+            and its version, device model, screen size, the App’s language,
+            whether Premium is unlocked, and the country derived from your IP
+            address at the time of sending (the IP address itself is not stored
+            with the event).
+          </li>
+          <li>
+            When a <strong>currency search finds nothing</strong>, the search
+            text is sent so we can add missing currencies. Only letters and
+            spaces are kept (no digits or symbols), cut to 20 characters. Please
+            do not type personal information into the currency search.
+          </li>
+          <li>
+            We do <strong>not</strong> send the amounts you calculate or any
+            other text you type.
+          </li>
+          <li>
+            This data is never used for advertising and never sold. PostHog
+            processes it on our behalf
+            (<a href="https://posthog.com/privacy">PostHog Privacy Policy</a>).
+          </li>
+          <li>
+            Because the identifier is anonymous, we cannot look up or delete the
+            events of a particular person. Reinstalling the App creates a new
+            identifier.
+          </li>
+        </ul>
+
+        <h3>5. Purchases</h3>
         <p>
           Curro offers an optional one-time <strong>Premium</strong> purchase.
           All payments are processed by <strong>Apple App Store</strong> or
@@ -221,7 +271,7 @@
           and Google.
         </p>
 
-        <h3>5. Third-party services</h3>
+        <h3>6. Third-party services</h3>
         <ul>
           <li>
             <strong>Apple App Store / Google Play</strong> — app distribution
@@ -231,28 +281,32 @@
             <strong>Our rates server</strong> — provides currency and
             exchange-rate data.
           </li>
+          <li>
+            <strong>PostHog, Inc.</strong> — anonymous usage statistics
+            (analytics processor).
+          </li>
         </ul>
 
-        <h3>6. Data sharing</h3>
+        <h3>7. Data sharing</h3>
         <p>
-          We do not sell, rent, or share any user information, because we do not
-          collect any.
+          We do not sell, rent, or share any user information. Anonymous usage
+          statistics are processed only by PostHog on our behalf.
         </p>
 
-        <h3>7. Children’s privacy</h3>
+        <h3>8. Children’s privacy</h3>
         <p>
           Curro does not collect personal data and is safe for users of all
           ages. It is not directed at children under 13 in a way that collects
           their information.
         </p>
 
-        <h3>8. Changes to this policy</h3>
+        <h3>9. Changes to this policy</h3>
         <p>
           We may update this Privacy Policy from time to time. Changes will be
           posted on this page with an updated “Last updated” date.
         </p>
 
-        <h3>9. Contact</h3>
+        <h3>10. Contact</h3>
         <p>
           If you have any questions about this Privacy Policy, contact us at
           <a href="mailto:stan.kozlovskii@gmail.com"
@@ -264,23 +318,27 @@
       <!-- ============ RUSSIAN ============ -->
       <div class="card" id="ru" hidden>
         <h2>Политика конфиденциальности</h2>
-        <p class="eff">Последнее обновление: 3 июля 2026 г.</p>
+        <p class="eff">Последнее обновление: 18 декабря 2026 г.</p>
 
         <p>
           Эта Политика конфиденциальности описывает, как мобильное приложение
           <strong>Curro</strong> («Приложение», «мы») обрабатывает информацию
           при его использовании. Curro — это конвертер валют со встроенным
           калькулятором. Приложение спроектировано так, чтобы работать без сбора
-          персональных данных.
+          персональных данных. Мы собираем только анонимную статистику
+          использования (какие экраны открываются, какие валюты конвертируются,
+          поиски валют без результата, какие сделаны покупки) под случайным
+          идентификатором, не связанным с вами.
         </p>
 
         <h3>1. Данные, которые мы не собираем</h3>
         <p>
           Curro <strong>не</strong> требует регистрации и
           <strong>не</strong> собирает, не хранит и не передаёт никакие
-          персональные данные — имя, адрес электронной почты, контакты,
+          персональные данные — имя, адрес электронной почты, контакты, точное
           местоположение или рекламные идентификаторы. В Приложении нет систем
-          аналитики, трекинга или рекламы.
+          трекинга или рекламы. Анонимная статистика использования из раздела 4 —
+          единственное, что Приложение отправляет о том, как им пользуются.
         </p>
 
         <h3>2. Данные, хранящиеся на вашем устройстве</h3>
@@ -312,7 +370,54 @@
           применяется для идентификации или отслеживания.
         </p>
 
-        <h3>4. Покупки</h3>
+        <h3>4. Статистика использования (аналитика)</h3>
+        <p>
+          Приложение отправляет анонимные события об использовании в
+          <strong>PostHog</strong> (PostHog, Inc., серверы в США) — например,
+          «введена сумма» с кодами двух валют, «сменена валюта», «показан экран
+          Премиум» или «загружены курсы» с указанием, пришли они с сервера или
+          из офлайн-копии. Мы смотрим на них только в целом, чтобы понять,
+          какие валюты нужны, доходят ли курсы до пользователей и как улучшить
+          Приложение.
+        </p>
+        <ul>
+          <li>
+            Каждое событие несёт <strong>случайный идентификатор</strong>,
+            созданный на устройстве только для этой цели. Это не имя, не email,
+            не номер телефона, не рекламный идентификатор и не серийный номер
+            устройства, и другим приложениям он не передаётся.
+          </li>
+          <li>
+            Вместе с событиями отправляется технический контекст: версия
+            приложения, операционная система и её версия, модель устройства,
+            размер экрана, язык Приложения, открыт ли Премиум, а также страна,
+            определённая по IP-адресу в момент отправки (сам IP-адрес вместе с
+            событием не хранится).
+          </li>
+          <li>
+            Если <strong>поиск валюты ничего не нашёл</strong>, текст запроса
+            отправляется, чтобы мы могли добавить недостающие валюты.
+            Сохраняются только буквы и пробелы (без цифр и символов), не длиннее
+            20 знаков. Пожалуйста, не вводите в поиск валют личные данные.
+          </li>
+          <li>
+            Мы <strong>не</strong> отправляем суммы, которые вы считаете, и
+            никакой другой введённый текст.
+          </li>
+          <li>
+            Эти данные никогда не используются для рекламы и не продаются.
+            PostHog обрабатывает их по нашему поручению
+            (<a href="https://posthog.com/privacy">политика конфиденциальности
+            PostHog</a>).
+          </li>
+          <li>
+            Поскольку идентификатор анонимный, мы не можем найти или удалить
+            события конкретного человека. Переустановка Приложения создаёт новый
+            идентификатор.
+          </li>
+        </ul>
+
+        <h3>5. Покупки</h3>
         <p>
           Curro предлагает необязательную разовую покупку
           <strong>Премиум</strong>. Все платежи обрабатываются
@@ -321,7 +426,7 @@
           регулируется политиками конфиденциальности Apple и Google.
         </p>
 
-        <h3>5. Сторонние сервисы</h3>
+        <h3>6. Сторонние сервисы</h3>
         <ul>
           <li>
             <strong>Apple App Store / Google Play</strong> — распространение
@@ -331,29 +436,34 @@
             <strong>Наш сервер курсов</strong> — предоставляет данные о валютах
             и курсах.
           </li>
+          <li>
+            <strong>PostHog, Inc.</strong> — анонимная статистика использования
+            (обработчик аналитики).
+          </li>
         </ul>
 
-        <h3>6. Передача данных</h3>
+        <h3>7. Передача данных</h3>
         <p>
           Мы не продаём, не сдаём в аренду и не передаём никакие данные
-          пользователей, поскольку не собираем их.
+          пользователей. Анонимную статистику использования обрабатывает только
+          PostHog по нашему поручению.
         </p>
 
-        <h3>7. Конфиденциальность детей</h3>
+        <h3>8. Конфиденциальность детей</h3>
         <p>
           Curro не собирает персональные данные и безопасно для пользователей
           любого возраста. Приложение не направлено на детей младше 13 лет с
           целью сбора их информации.
         </p>
 
-        <h3>8. Изменения политики</h3>
+        <h3>9. Изменения политики</h3>
         <p>
           Мы можем время от времени обновлять эту Политику конфиденциальности.
           Изменения будут публиковаться на этой странице с обновлённой датой
           «Последнее обновление».
         </p>
 
-        <h3>9. Контакты</h3>
+        <h3>10. Контакты</h3>
         <p>
           Если у вас есть вопросы по этой Политике конфиденциальности, напишите
           нам на

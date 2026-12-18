@@ -14,63 +14,121 @@
     h2 { font-size: 1.15rem; margin-top: 2rem; }
     .muted { opacity: 0.7; font-size: 0.9rem; }
     code { background: rgba(127,127,127,0.15); padding: 0.1em 0.35em; border-radius: 4px; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { text-align: left; padding: 0.4em 0.6em; border-bottom: 1px solid rgba(127,127,127,0.3); vertical-align: top; }
   </style>
 </head>
 <body>
   <h1>Privacy Policy for “been”</h1>
-  <p class="muted">Last updated: 1 June 2026</p>
+  <p class="muted">Last updated: 18 December 2026</p>
 
   <p>
     <strong>been</strong> is a travel-tracking app that lets you mark which
     countries you have visited. This policy explains how the app handles your
-    information. In short: <strong>it does not collect, transmit, or share any
-    personal data.</strong>
+    information. In short: <strong>your travel list stays on your device, there
+    is no account, no advertising and no tracking. The app collects anonymous
+    usage statistics (which screens are opened, how many countries are marked,
+    whether the map was shared) under a random identifier that is not linked to
+    you.</strong>
   </p>
 
-  <h2>Data we collect</h2>
-  <p>
-    None. The app does not collect personal information, usage analytics,
-    advertising identifiers, or location data, and it does not require an
-    account.
-  </p>
-
-  <h2>Data stored on your device</h2>
+  <h2>1. Data stored on your device</h2>
   <p>
     Your selection of visited countries and your app preferences (theme, which
     region lists are expanded) are saved <em>locally on your device only</em>,
-    using the operating system’s standard local storage. This data never leaves
-    your device and is not sent to us or any third party. Uninstalling the app
-    removes it.
+    using the operating system’s standard local storage. This data is not sent
+    to us or any third party. Uninstalling the app removes it.
   </p>
 
-  <h2>Network access</h2>
+  <h2>2. Usage statistics (analytics)</h2>
   <p>
-    The app works fully offline and does not connect to the internet to operate.
-    It does not include analytics, advertising, or tracking SDKs.
+    To understand how the app is used and what to improve, the app sends
+    anonymous usage events to <strong>PostHog</strong> (PostHog, Inc., servers
+    in the United States). An event is, for example, “a country was marked as
+    visited from the map”, “the map was shared” or “the country list was
+    searched”. Each event carries:
+  </p>
+  <ul>
+    <li>a random identifier generated on your device for this purpose (not your
+      name, email, phone number, advertising ID or device serial number; it is
+      not shared with any other app or service);</li>
+    <li>technical context: app version, operating system and version, device
+      model, screen size, interface language, the number of countries you have
+      marked, and the country derived from your IP address at the time of
+      sending (the IP address itself is not stored with the event).</li>
+  </ul>
+  <p>
+    We do not send anything you type (such as search text) or the image you
+    share. The data is used only in aggregate to improve the app and is never
+    used for advertising or sold. PostHog processes it on our behalf under its
+    <a href="https://posthog.com/privacy">privacy policy</a>. Because the
+    identifier is random and anonymous, we cannot look up or delete the events
+    of a particular person; reinstalling the app generates a new identifier.
   </p>
 
-  <h2>Sharing</h2>
+  <h2>3. Sharing</h2>
   <p>
     When you use the “Share map” feature, the app generates an image and hands
     it to your device’s standard share sheet. You choose if and where to share
     it. The app itself does not upload or transmit this image anywhere.
   </p>
 
-  <h2>Children’s privacy</h2>
+  <h2>4. Rating prompt</h2>
   <p>
-    The app does not knowingly collect any data from anyone, including children.
+    The app may show the system “Rate this app” dialog of Google Play or the
+    App Store. That dialog is provided by the store; we do not receive your
+    rating or any data from it.
   </p>
 
-  <h2>Changes to this policy</h2>
+  <h2>5. Permissions</h2>
+  <table>
+    <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>Internet</td><td>Sending anonymous usage statistics. The app itself works offline.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>6. Third parties</h2>
+  <table>
+    <thead><tr><th>Party</th><th>What they receive</th><th>Role</th></tr></thead>
+    <tbody>
+      <tr><td>PostHog, Inc.</td><td>Anonymous usage events (section 2)</td><td>Analytics processor</td></tr>
+    </tbody>
+  </table>
+  <p>We do not sell personal data and do not share it for advertising or marketing.</p>
+
+  <h2>7. Children’s privacy</h2>
+  <p>
+    The app does not knowingly collect personal data from anyone, including
+    children. Usage statistics are anonymous and cannot be traced back to a
+    person.
+  </p>
+
+  <h2>8. Changes to this policy</h2>
   <p>
     If this policy changes, the updated version will be posted at this page with
     a new “last updated” date.
   </p>
 
-  <h2>Contact</h2>
+  <h2>9. Contact</h2>
   <p>
     Questions about this policy? Contact:
     <a href="mailto:stan.kozlovskii@gmail.com">stan.kozlovskii@gmail.com</a>.
   </p>
+
+  <h2 id="ru" lang="ru">Политика конфиденциальности (RU)</h2>
+  <div lang="ru">
+  <p>been — приложение для отметки стран, в которых вы побывали. Аккаунт не нужен, мы не запрашиваем имя, e-mail, контакты или геолокацию.</p>
+  <ul>
+    <li>Список посещённых стран и настройки (тема, раскрытые регионы) хранятся <strong>только на вашем устройстве</strong>. Мы их не получаем. Удаление приложения удаляет и данные.</li>
+    <li>Нет рекламы, рекламных идентификаторов и отчётов о сбоях.</li>
+    <li>Мы собираем <strong>анонимную статистику использования</strong> через сервис PostHog (PostHog, Inc., серверы в США): какие экраны открывались, сколько стран отмечено, был ли поделён список. К событию прилагаются случайный идентификатор, созданный на устройстве только для этой цели (не имя, не e-mail, не рекламный ID), версия приложения и ОС, модель устройства, язык интерфейса, число отмеченных стран и страна по IP-адресу на момент отправки (сам IP с событием не хранится). Текст поиска и само изображение карты не отправляются. Данные используются только в сводном виде для улучшения приложения, не продаются и не используются для рекламы. Идентификатор анонимный, поэтому найти или удалить события конкретного человека мы не можем; переустановка приложения создаёт новый.</li>
+    <li>Функция «Поделиться картой» создаёт картинку и передаёт её системному меню «Поделиться»; куда она уйдёт, решаете вы. Само приложение её никуда не загружает.</li>
+    <li>Окно «Оцените приложение» показывает сам стор; оценку мы не получаем.</li>
+    <li>Разрешения: интернет — для отправки анонимной статистики. Само приложение работает без сети.</li>
+    <li>Мы не продаём данные и не передаём их для рекламы. Приложение не собирает персональные данные детей.</li>
+  </ul>
+  <p>Вопросы: <a href="mailto:stan.kozlovskii@gmail.com">stan.kozlovskii@gmail.com</a>. Изменения публикуются на этой странице с новой датой.</p>
+  </div>
 </body>
 </html>
